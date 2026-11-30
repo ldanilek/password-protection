@@ -26,6 +26,8 @@ If you can [install GMP](https://gmplib.org) (```make gmp```) and Openssl (```ma
 1. Run ```make```.
 2. Optional: move encrypt and decrypt to a directory in your $PATH variable (done automatically by ```make link``` or ```make install```)
 
+To check that the default password round-trips, run `sh tests/default-password-round-trip.sh` after building.
+
 ## Everyday Use
 
 * ```encrypt [options] ArchiveName File1 File2 ...```
