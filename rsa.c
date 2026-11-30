@@ -29,7 +29,7 @@
 // (not that it matters since the hash value is easily attainable anyway)
 bool arraysAreEqual(unsigned char* one, unsigned char* two, int n)
 {
-    unsigned char diff;
+    unsigned char diff = 0;
     for (int i = 0; i < n; i++)
     {
         diff |= one[i] ^ two[i];
